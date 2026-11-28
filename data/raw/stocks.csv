@@ -1,0 +1,6 @@
+symbol,company_name,exchange,sector
+AAPL,Apple Inc.,NASDAQ,Technology
+MSFT,Microsoft Corporation,NASDAQ,Technology
+NVDA,NVIDIA Corporation,NASDAQ,Technology
+AMZN,Amazon.com Inc.,NASDAQ,Consumer Discretionary
+JPM,JPMorgan Chase & Co.,NYSE,Financials

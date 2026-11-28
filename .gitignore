@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local database and logs
+*.duckdb
+*.wal
+logs/
+
+# OS / editor
+.DS_Store
+.vscode/

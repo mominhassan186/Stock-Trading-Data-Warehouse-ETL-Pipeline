@@ -164,18 +164,6 @@ FROM mart.daily_trading
 ORDER BY trade_date, symbol;
 ```
 
-## 7. Suggested practice tasks
-
-Do not just read the finished code. Try to explain each SQL statement in your own words.
-
-1. Change the sample data generator to create 1,000 trades.
-2. Add a `sector` column to `dim_stock` and include it in a mart.
-3. Create a `monthly_trading` mart using `DATE_TRUNC`.
-4. Add a data quality check for negative trade quantity or price.
-5. Add an `order` source file and model order lifecycle separately from executed trades.
-6. Add a Python log file with pipeline start time, end time and row counts.
-7. Implement SCD Type 2 for customer address changes.
-8. Add a proper date dimension with month, quarter, year and weekday attributes.
 
 ## 8. Important notes
 
